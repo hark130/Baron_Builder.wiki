@@ -10,7 +10,7 @@
 1. Click on [Baron_Builder](https://github.com/hark130/Baron_Builder)
 2. Select the branch to be merged from the "Branch:" pull down menu
 3. Click the "**New pull request**" button to the right of the "Branch:" pull down menu
-4. Click the "base:" pull down menu and select "practice"
+4. Click the "base:" pull down menu and select "development"
 5. Be a pal and leave a comment
 6. Click the green "Create pull request" button
 

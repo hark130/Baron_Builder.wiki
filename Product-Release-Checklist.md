@@ -8,5 +8,5 @@
 * [ ] Add a synopsis to "Releasable Products"(?) wiki page
 * [ ] Add an entry to the top-level README(?)
 * [ ] Comment out all DEBUG statements
-* [ ] Merge practice into master
+* [ ] Merge development into master
 * [ ] Tag a version (optional)

@@ -1,7 +1,7 @@
 # GIT Instructions
 
 ## Branching
-1. ```git checkout practice```
+1. ```git checkout development```
 2. ```git pull```
 3. ```git checkout -b new_branch```
 4. ```git push -u origin new_branch```

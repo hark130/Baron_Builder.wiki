@@ -3,6 +3,7 @@
 ## 1. Install Latest Versions
 
 ```python3 -m pip install --user --upgrade setuptools wheel```
+
 **Tip:**  IF you have trouble installing these, see the [Installing Packages](https://packaging.python.org/tutorials/installing-packages/) tutorial. 
 
 ## 2. Execute Setup

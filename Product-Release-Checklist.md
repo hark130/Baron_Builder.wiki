@@ -9,4 +9,5 @@
 * [ ] Add an entry to the top-level README(?)
 * [ ] Comment out all DEBUG statements
 * [ ] Merge development into master
+* [ ] Generate a distribution package
 * [ ] Tag a version (optional)

@@ -9,5 +9,5 @@
 * [ ] Add an entry to the top-level README(?)
 * [ ] Comment out all DEBUG statements
 * [ ] Merge development into master
-* [ ] Generate a distribution package
+* [ ] [Generate a distribution package](Generating-Distribution-Archives)
 * [ ] Tag a version (optional)

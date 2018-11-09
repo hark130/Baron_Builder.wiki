@@ -10,7 +10,8 @@
 
 ```cd Baron_Builder```
 ```python3 setup.py sdist bdist_wheel```
-NOTE:  The ```tar.gz``` file is a [source archive](https://packaging.python.org/glossary/#term-source-archive) whereas the ```.whl``` file is a [built distribution](https://packaging.python.org/glossary/#term-built-distribution). Newer [pip](https://packaging.python.org/key_projects/#pip) versions preferentially install built distributions, but will fall back to source archives if needed. You should always upload a source archive and provide built archives for the platforms your project is compatible with.
+
+**NOTE:**  The ```tar.gz``` file is a [source archive](https://packaging.python.org/glossary/#term-source-archive) whereas the ```.whl``` file is a [built distribution](https://packaging.python.org/glossary/#term-built-distribution). Newer [pip](https://packaging.python.org/key_projects/#pip) versions preferentially install built distributions, but will fall back to source archives if needed. You should always upload a source archive and provide built archives for the platforms your project is compatible with.
 
 ## 3. Upload to the Python Package Index
 

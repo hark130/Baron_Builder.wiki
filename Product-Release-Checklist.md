@@ -9,5 +9,7 @@
 * [ ] Add an entry to the top-level README(?)
 * [ ] Comment out all DEBUG statements
 * [ ] Merge development into master
-* [ ] [Generate a distribution package](Generating-Distribution-Archives)
+* [ ] [Generate a distribution package](Generating-Distribution-Archives#2-execute-setup)
+* [ ] [Upload the distribution package](Generating-Distribution-Archives#3-upload-to-the-python-package-index)
+* [ ] [Install the new distribution package](Generating-Distribution-Archives#4-install-the-newly-uploaded-package)
 * [ ] Tag a version (optional)

@@ -9,6 +9,7 @@
 ## 2. Execute Setup
 
 ```cd Baron_Builder```
+
 ```python3 setup.py sdist bdist_wheel```
 
 **NOTE:**  The ```tar.gz``` file is a [source archive](https://packaging.python.org/glossary/#term-source-archive) whereas the ```.whl``` file is a [built distribution](https://packaging.python.org/glossary/#term-built-distribution). Newer [pip](https://packaging.python.org/key_projects/#pip) versions preferentially install built distributions, but will fall back to source archives if needed. You should always upload a source archive and provide built archives for the platforms your project is compatible with.
@@ -30,7 +31,7 @@
 1.  Use [pip](https://packaging.python.org/key_projects/#pip) to install the package and verify it works.
 ```python3 -m pip install --index-url https://test.pypi.org/simple/ baron_builder```
 
-2.  Test it was correctly installed by importing the module and referencing ```baron_builder``` (see: ```name``` property in [__init__.py](https://github.com/hark130/Baron_Builder/blob/wheel/baron_builder/__init__.py))
+2.  Test it was correctly installed by importing the module and referencing ```baron_builder``` (see: ```name``` property in [`__init__.py`](https://github.com/hark130/Baron_Builder/blob/wheel/baron_builder/__init__.py))
 
 ```
 >>> import baron_builder
